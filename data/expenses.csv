@@ -1,0 +1,11 @@
+Date,Category,Amount,Payment_Method,Description
+2025-01-01,Food,250,UPI,Lunch
+2025-01-02,Travel,120,Card,Bus Ticket
+2025-01-03,Shopping,1500,UPI,Clothes
+2025-01-04,Bills,2200,Net Banking,Electricity Bill
+2025-01-05,Food,300,Cash,Dinner
+2025-02-01,Entertainment,800,Card,Movie
+2025-02-02,Travel,500,UPI,Cab
+2025-02-03,Food,450,Cash,Restaurant
+2025-03-01,Shopping,2000,Card,Shoes
+2025-03-05,Bills,1800,UPI,Internet Bill
